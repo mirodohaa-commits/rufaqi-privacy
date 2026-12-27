@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>الختمة الجماعية | رفيقي إلى الجنة</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(#15366a,#0a1c44 55%,#050e1e);color:#dce6fa;font:18px/1.7 Tahoma,Arial,sans-serif;text-align:center}main{box-sizing:border-box;width:100%;max-width:420px;padding:28px 22px}h1{color:#ffe2a2;font-size:27px;margin:0 0 8px}#code{direction:ltr;font-size:36px;font-weight:bold;color:#ffe2a2;border:2px solid #e2b566;border-radius:22px;padding:14px;margin:20px 0}a{display:block;border-radius:28px;padding:14px;margin:12px 0;text-decoration:none;font-weight:bold}#open{background:#f0c06a;color:#101c3a}#get{border:1.5px solid #e2b566;color:#ffe2a2}small{color:#a9bce0;font-size:15px}[hidden]{display:none}</style></head>
+<body><main><h1>الختمة الجماعية</h1><p id="say">افتح الختمة في تطبيق «رفيقي إلى الجنة»، واحجز جزءًا تقرؤه.</p><div id="code" hidden></div><a id="open" hidden>افتح الختمة في التطبيق</a><a id="get" href="https://play.google.com/store/apps/details?id=com.rufaqa.ilaljannah">نزّل التطبيق</a><small id="then" hidden>بعد تنزيل التطبيق ارجع إلى هذه الصفحة واضغط «افتح الختمة في التطبيق». التطبيق لهواتف أندرويد.</small></main>
+<script>
+var c=decodeURIComponent(location.hash.slice(1)).toUpperCase().replace(/-/g,"");
+if(/^[A-HJKMNP-Z2-9]{8}$/.test(c)){var d=document,g=function(i){return d.getElementById(i)};g("code").textContent=c.slice(0,4)+"-"+c.slice(4);g("open").href="intent://khatma/"+c+"#Intent;scheme=rufaqa;package=com.rufaqa.ilaljannah;S.browser_fallback_url="+encodeURIComponent(g("get").href)+";end";g("code").hidden=g("open").hidden=g("then").hidden=false}
+else if(c)document.getElementById("say").textContent="الرابط غير مكتمل. اطلب من صاحبك أن يرسله مرة أخرى.";
+</script></body></html>
